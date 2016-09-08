@@ -6,5 +6,5 @@ webmis是多年开发中整理并开发的前端插件，整合了Jquery、CodeM
 ## WebMIS Phalcon
 基于Phalcon框架开发的多用户、多权限开源解决方案！提供整体网站开发体系、解决后台管理和二次开发问题。
 
-[安装配置](https://github.com/ksphp/phalcon-webmis/wiki/install)
+* [安装配置](https://github.com/ksphp/phalcon-webmis/wiki/install)
 
