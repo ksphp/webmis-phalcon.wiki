@@ -28,7 +28,7 @@ echo "/var/swapfile swap swap defaults 0 0" >>/etc/fstab
 # Svn 方式
 svn co https://github.com/ksphp/phalcon-webmis/trunk webmis-phalcon
 # Git 方式
-git clone https://github.com/ksphp/phalcon-webmis.git webmis-phalcon
+git clone --depth=1 https://github.com/ksphp/phalcon-webmis.git webmis-phalcon
 ```
 
 ## 三、配置环境
