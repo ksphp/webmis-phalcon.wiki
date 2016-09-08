@@ -93,3 +93,8 @@ server {
     }
 }
 ```
+
+## 四、安装向导
+```bash
+http://phalcon.ksphp.cn
+```
