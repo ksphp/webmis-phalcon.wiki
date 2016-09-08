@@ -1,6 +1,17 @@
 ## 一、安装Phalcon框架
 https://phalconphp.com/zh/download
 
+### 添加到PHP扩展
+extension=phalcon.so // 添加到INI文件
+```bash
+# CentOS
+vi /etc/php.d/phalcon.ini
+
+# Ubunut
+vi /etc/php5/mods-available/phalcon.ini
+ln -s /etc/php5/mods-available/phalcon.ini /etc/php5/fpm/conf.d/phalcon.ini
+```
+
 ### 无法编译C的解决方法(阿里云ECS、腾讯云CVM)
 ```bash
 # 编译时内存不足导致
