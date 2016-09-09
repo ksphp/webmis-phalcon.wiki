@@ -109,3 +109,4 @@ server {
 ```bash
 http://phalcon.ksphp.cn/install
 ```
+注意：安装完成后记得删除该目录！
