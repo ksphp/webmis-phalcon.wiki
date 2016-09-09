@@ -8,3 +8,5 @@ webmis是多年开发中整理并开发的前端插件，整合了Jquery、CodeM
 
 * [安装配置](WP-01-install)
 
+## Linux
+常用shell命令和实际运用配置文章。
