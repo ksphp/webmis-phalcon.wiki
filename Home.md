@@ -8,9 +8,9 @@ webmis是多年开发中整理并开发的前端插件，整合了Jquery、CodeM
 * [Html5视频播放器( __vod__ )](webmis-03-vod)
 
 第三方插件
-* [Html5 图表( __ChartJS__ )](webmis-01-other-chart)
-* [在线HTML编辑器( __TinyMCE__ )](webmis-02-other-tinymce)
-* [在线代码编辑( __CodeMirror__ )](webmis-03-other-codemirror)
+* [Html5 图表( __ChartJS__ )](webmis-other-chart)
+* [在线HTML编辑器( __TinyMCE__ )](webmis-other-tinymce)
+* [在线代码编辑( __CodeMirror__ )](webmis-other-codemirror)
 
 ## wPhalcon
 基于Phalcon框架开发的多用户、多权限开源解决方案！提供整体网站开发体系、解决后台管理和二次开发问题。
