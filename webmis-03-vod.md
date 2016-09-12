@@ -9,7 +9,11 @@ $.webmis.vod({参数1, 参数2, 参数3, ...});
 ```javascript
 <script type="text/javascript">
 $(function(){
-$.webmis.vod({title:"WebMIS 测试视频",src:"/upload/docs/vod/test.mp4",poster:"/upload/docs/vod/test.jpg"});
+    $.webmis.vod({
+        title:"WebMIS 测试视频",
+        src:"/upload/docs/vod/test.mp4",
+        poster:"/upload/docs/vod/test.jpg"
+    });
 });
 </script>
 ```
