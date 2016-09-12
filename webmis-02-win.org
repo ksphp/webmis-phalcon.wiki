@@ -5,9 +5,9 @@ $.webmis.win( 动作, {参数1, 参数2, 参数3, ...});
 
 |动作|参数|说明|
 |--------|----|-----------|
-|__open__| title: '信息提示' | // 窗口标题，默认：“信息提示” |
-| __load__ | $.webmis.win('load',data); | // 加载内容 ‘data’ |
-| __close__ | $.webmis.win('close',url); | // 关闭窗口并跳转到 ‘url’，无URL不跳转 |
+| open | title: '信息提示' | // 窗口标题，默认：“信息提示” |
+| load | $.webmis.win('load',data); | // 加载内容 ‘data’ |
+| close | $.webmis.win('close',url); | // 关闭窗口并跳转到 ‘url’，无URL不跳转 |
 
 ```javascript
 // 提示框
