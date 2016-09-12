@@ -1,7 +1,7 @@
 ## 自动加载CSS和JS文件
 $.webmis.inc({files:[File1, File2, File3, ...], doc: 'body'});
 
-### 案例
+### 实例
 ```javascript
 <script type="text/javascript">
 $(function(){
