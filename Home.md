@@ -27,6 +27,6 @@ webmis是多年开发中整理并开发的前端插件，整合了Jquery、CodeM
 * [表单异步提交( __AjaxForm__ )](webmis-other-ajaxform)
 
 ## Linux
-常用shell命令和实际运用配置文章。
+常用shell命令和配置文章。
 
 近期更新...
