@@ -27,7 +27,7 @@ $(function(){
 
 ```php
 function ajaxform(){
-    $uname = trim($this->request->get('uname'));
+	$uname = trim($this->request->get('uname'));
 	$passwd = trim($this->request->get('passwd'));
 	echo '{"status":"y","uname":"'.$uname.'","passwd":"'.$passwd.'"}';
 }
