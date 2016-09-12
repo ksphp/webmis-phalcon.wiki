@@ -20,6 +20,7 @@ webmis是多年开发中整理并开发的前端插件，整合了Jquery、CodeM
 * [在线HTML编辑器( __TinyMCE__ )](webmis-other-tinymce)
 * [在线代码编辑( __CodeMirror__ )](webmis-other-codemirror)
 * [表单验证( __Validate__ )](webmis-other-validate)
+* [表单异步提交( __AjaxForm__ )](webmis-other-ajaxform)
 
 ## wPhalcon
 基于Phalcon框架开发的多用户、多权限开源解决方案！提供整体网站开发体系、解决后台管理和二次开发问题。
