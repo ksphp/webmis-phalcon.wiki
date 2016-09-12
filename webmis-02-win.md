@@ -8,7 +8,7 @@ $.webmis.win( 动作, {参数1, 参数2, 参数3, ...});
 | load | $.webmis.win('load',data); | // 加载内容 ‘data’ |
 | close | $.webmis.win('close',url); | // 关闭窗口并跳转到 ‘url’，无URL不跳转 |
 
-### 案例
+### 实例
 ```javascript
 // 提示框
 $.webmis.win('open',{content:'<span class="suc"><em></em>提示信息！</span>',AutoClose:3});
