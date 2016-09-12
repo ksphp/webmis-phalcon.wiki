@@ -31,5 +31,6 @@ $(function(){
     };
     var ctx = $("#myChart");
     var myNewChart = new Chart(ctx,{type: 'line',data:data});
+});
 </script>
 ```
