@@ -4,7 +4,8 @@ $.webmis.win( 动作, {参数1, 参数2, 参数3, ...});
 ### 使用说明
 |动作|参数|说明|
 |--------|----|-----------|
-| __open__ | title: '信息提示' | // 窗口标题，默认：“信息提示” |
+| __open__ | title: '信息提示' | 窗口标题，默认：“信息提示” |
+| id | Number | A unique identifier required to _clear_, _cancel_, _update_ or retrieve the local notification in the future<br>- Default: __0__ |
 
 
 ```javascript
