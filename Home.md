@@ -3,6 +3,13 @@ Welcome to the phalcon-webmis wiki!
 ## WebMIS
 webmis是多年开发中整理并开发的前端插件，整合了Jquery、CodeMirror、TinyMCE、Chart等插件！功能有字体图标、自动加载CSS或JS、提示框、HTML5视频播放、图表、表单验证、编辑器、文件上传等常用功能。
 
+### 安装
+```html
+<link rel="stylesheet" type="text/css" href="/webmis/themes/default/webmis.css" />
+<script type="text/javascript" src="/webmis/plugin/jquery/jquery-3.min.js"></script>
+<script type="text/javascript" src="/webmis/jquery.webmis.js"></script>
+```
+
 * [自动加载CSS和JS文件( __inc__ )](webmis-01-inc)
 * [弹出式窗口( __win__ )](webmis-02-win)
 * [Html5视频播放器( __vod__ )](webmis-03-vod)
